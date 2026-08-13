@@ -1,0 +1,11 @@
+Feature,Importance
+Climate_Risk_Score,0.5149014059395517
+Total_Extreme_Events,0.21925031324306563
+Extreme_Weather_Index,0.15537336638816443
+Drought_Frequency,0.04577167329242227
+Average_Temperature_C,0.04215361051025627
+Flood_Frequency,0.011431504281324263
+Fertilizer_Use_Index,0.0035693386215960455
+Annual_Rainfall_mm,0.0027315495824101286
+Farm_Size_Ha,0.0025279277507996175
+Soil_Fertility_Index,0.0022893103904097255

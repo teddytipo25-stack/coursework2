@@ -1,0 +1,29 @@
+COURSEWORK TWO - TASK 4
+PREDICTIVE MODELLING
+Climate Risks and Agricultural Crop Yields in Uganda
+===========================================================================
+
+EXPERIMENT SETTINGS
+Random state: 42
+Test proportion: 20%
+
+REGRESSION
+----------------------------------------
+Best model: Linear Regression
+MAE: 0.7120
+RMSE: 0.8587
+R-squared: 0.3663
+
+CLASSIFICATION
+----------------------------------------
+Best model: Random Forest Classification
+Accuracy: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1-score: 1.0000
+ROC-AUC: 1.0000
+
+METHODOLOGICAL NOTES
+----------------------------------------
+Climate_Risk_Category was excluded from classification predictors because it is the target used to create High_Climate_Risk.
+Crop_Yield_Tonnes_Per_Ha was excluded from classification predictors because it is the target of the regression model and should not be used to predict climate risk.

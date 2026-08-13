@@ -1,0 +1,22 @@
+COURSEWORK TWO - TASK 3
+EXPLORATORY DATA ANALYSIS
+Climate Risks and Agricultural Crop Yields in Uganda
+======================================================================
+
+Number of records: 2,000
+Number of variables: 18
+
+KEY FINDINGS
+--------------------------------------------------
+Highest average-yielding crop: Cassava (3.551 tonnes/ha)
+Highest average-yielding region: Central (2.155 tonnes/ha)
+Rainfall-yield correlation: 0.164
+Temperature-yield correlation: -0.146
+Drought-yield correlation: -0.211
+Flood-yield correlation: -0.143
+Climate risk score-yield correlation: -0.310
+
+Average yield by climate risk:
+High: 1.351 tonnes/ha
+Low: 2.402 tonnes/ha
+Moderate: 1.931 tonnes/ha

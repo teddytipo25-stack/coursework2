@@ -1,0 +1,11 @@
+,Annual_Rainfall_mm,Average_Temperature_C,Drought_Frequency,Flood_Frequency,Extreme_Weather_Index,Soil_Fertility_Index,Fertilizer_Use_Index,Farm_Size_Ha,Climate_Risk_Score,Crop_Yield_Tonnes_Per_Ha
+Annual_Rainfall_mm,1.0,0.036,0.008,0.016,0.009,0.004,-0.049,-0.007,-0.01,0.164
+Average_Temperature_C,0.036,1.0,-0.004,-0.006,0.004,-0.001,-0.01,-0.041,0.302,-0.146
+Drought_Frequency,0.008,-0.004,1.0,0.006,0.82,-0.002,0.021,-0.031,0.827,-0.211
+Flood_Frequency,0.016,-0.006,0.006,1.0,0.485,-0.015,-0.022,0.023,0.434,-0.143
+Extreme_Weather_Index,0.009,0.004,0.82,0.485,1.0,-0.013,0.011,-0.011,0.888,-0.252
+Soil_Fertility_Index,0.004,-0.001,-0.002,-0.015,-0.013,1.0,-0.004,0.002,0.0,0.357
+Fertilizer_Use_Index,-0.049,-0.01,0.021,-0.022,0.011,-0.004,1.0,-0.009,0.003,0.217
+Farm_Size_Ha,-0.007,-0.041,-0.031,0.023,-0.011,0.002,-0.009,1.0,-0.018,-0.016
+Climate_Risk_Score,-0.01,0.302,0.827,0.434,0.888,0.0,0.003,-0.018,1.0,-0.31
+Crop_Yield_Tonnes_Per_Ha,0.164,-0.146,-0.211,-0.143,-0.252,0.357,0.217,-0.016,-0.31,1.0
