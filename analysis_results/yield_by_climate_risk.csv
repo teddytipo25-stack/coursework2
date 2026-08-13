@@ -1,0 +1,4 @@
+Climate_Risk_Category,count,mean,median,std
+High,150,1.351,1.2,0.915
+Low,897,2.402,2.26,1.061
+Moderate,953,1.931,1.8,1.013

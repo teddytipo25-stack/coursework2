@@ -1,0 +1,5 @@
+Region,count,mean,median,std
+Central,551,2.155,2.02,1.096
+Western,455,2.12,2.01,1.059
+Northern,461,2.072,1.94,1.094
+Eastern,533,2.046,1.94,1.045

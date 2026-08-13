@@ -1,0 +1,69 @@
+
+COURSEWORK TWO - TASK 2 DATA QUALITY REPORT
+============================================================
+
+Research Topic:
+Climate Risks and Agricultural Crop Yields in Uganda
+
+ORIGINAL DATASET
+------------------------------------------------------------
+Records: 2,000
+Variables: 15
+
+QUALITY CHECKS
+------------------------------------------------------------
+Missing values before cleaning: 0
+Duplicate rows before cleaning: 0
+
+Missing values after cleaning: 0
+Duplicate rows after cleaning: 0
+
+FINAL DATASET
+------------------------------------------------------------
+Records: 2,000
+Variables: 18
+
+OUTPUT FILE
+------------------------------------------------------------
+C:\work\terissa\data\datacleaned\uganda_climate_crop_yields_cleaned.csv
+
+KEY VARIABLES
+------------------------------------------------------------
+Target variable:
+Crop_Yield_Tonnes_Per_Ha
+
+Climate variables:
+Annual_Rainfall_mm
+Average_Temperature_C
+Drought_Frequency
+Flood_Frequency
+Extreme_Weather_Index
+Climate_Risk_Score
+
+Agricultural variables:
+Soil_Fertility_Index
+Fertilizer_Use_Index
+Farm_Size_Ha
+Irrigation_Access
+
+Categorical variables:
+Region
+Crop
+Climate_Risk_Category
+
+DERIVED VARIABLES
+------------------------------------------------------------
+Total_Extreme_Events
+Rainfall_Category
+Temperature_Risk
+
+DATA QUALITY CONCLUSION
+------------------------------------------------------------
+The dataset was checked for missing values, duplicate records,
+invalid numeric values and categorical inconsistencies.
+
+Numeric missing values were handled using median imputation,
+while categorical missing values were handled using the mode.
+
+The cleaned dataset is suitable for exploratory analysis,
+statistical analysis, visualization and predictive modelling.
