@@ -1,0 +1,41 @@
+# Data Transformations & Wrangling
+
+## 1) Missing Value Imputation
+
+Missing values in the `fertilizer_kg_ha` column were handled by region-based median imputation. This preserves the distribution within each region and reduces bias from missing observations.
+
+```python
+import pandas as pd
+
+# df is the cleaned agricultural dataset
+# Replace missing fertilizer values with the median value for the same region
+
+df["fertilizer_kg_ha"] = (
+    df.groupby("region")["fertilizer_kg_ha"]
+      .transform(lambda x: x.fillna(x.median()))
+)
+```
+
+This approach ensures that each region uses its own typical fertilizer application level when the original value is missing.
+
+## 2) Outlier Mitigation
+
+Yield values that exceeded 3 standard deviations from the mean were capped using a winsorization approach. This limits the influence of extreme measurement noise while keeping the data within a realistic range.
+
+```python
+mean_yield = df["yield"].mean()
+std_yield = df["yield"].std(ddof=0)
+
+lower_bound = mean_yield - 3 * std_yield
+upper_bound = mean_yield + 3 * std_yield
+
+df["yield"] = df["yield"].clip(lower=lower_bound, upper=upper_bound)
+```
+
+This process reduces the effect of unusually high or low values caused by data collection anomalies or measurement error, while preserving the overall structure of the dataset.
+
+## Summary
+
+The final preprocessing steps applied were:
+- Missing fertilizer values were imputed using region-wise median values.
+- Yield outliers beyond ±3 standard deviations were capped to reduce noise and stabilize model inputs.
